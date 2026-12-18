@@ -34,8 +34,8 @@
 
     <rect x="666" y="110" width="185" height="86" rx="12" fill="#1A1330" stroke="#A371F7" stroke-opacity="0.72"/>
     <text x="686" y="138" fill="#D2A8FF" font-size="13" font-weight="800">REPOS CONTRIBUTED</text>
-    <text x="686" y="176" fill="#F0F6FC" font-size="38" font-weight="900">82+</text>
+    <text x="686" y="176" fill="#F0F6FC" font-size="38" font-weight="900">0+</text>
   </g>
 
-  <text x="48" y="218" fill="#C9D1D9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">197 pull requests merged across 82+ public repositories.</text>
+  <text x="48" y="218" fill="#C9D1D9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">197 pull requests merged across 0+ public repositories.</text>
 </svg>
